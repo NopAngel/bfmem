@@ -1,0 +1,19 @@
+bfmem is a general purpose freestanding malloc implementation that emphasizes
+fragmentation avoidance and scalable concurrent arena support. bfmem is designed 
+from the ground up as a zero-dependency allocator optimized for low-level systems, 
+utilizing thread-local caches (tcache) and hardware-locked atomic spinlocks to achieve 
+lock-free scaling under parallel execution loops. Modern development efforts 
+broadened to include dynamic system page orchestration via native mmap/mremap boundaries 
+and embedded core status monitoring hooks. Ongoing development efforts trend toward 
+making bfmem among the best independent allocators for a broad range of demanding, 
+isolated application runtimes, and eliminating multithreaded lock contention 
+vulnerabilities that have practical repercussions for real world systems.
+
+The COPYING file contains copyright and licensing information.
+
+The INSTALL.TXT file contains information on how to configure, build, and install
+bfmem.
+
+The ChangeLog file contains a brief summary of changes for each release.
+
+  * URL: https://github.com/NopAngel/bfmem

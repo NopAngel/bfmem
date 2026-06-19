@@ -140,6 +140,7 @@ static int get_bin_index(size_t size) {
     return -1;
 }
 
+
 static struct slab_meta* create_new_slab(size_t size_class, struct arena *arena) {
     void *raw_mem = allocate_system_extent(EXTENT_SIZE, arena);
     if (!raw_mem) return NULL;
@@ -317,9 +318,7 @@ void* bfrealloc(void *ptr, size_t size) {
 }
 
 void bfmem_stats(void) {
-    internal_print_string("\n========================================\n");
-    internal_print_string("          BFMEM DIAGNOSTIC DUMP         \n");
-    internal_print_string("========================================\n");
+    internal_print_string("\n          BFMEM DIAGNOSTIC DUMP         \n");
     
     size_t total_system_mapped = 0;
     
